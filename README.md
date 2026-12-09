@@ -126,17 +126,6 @@ Buka `http://127.0.0.1:8000`.
 4. **Approval:** login admin, approve "Anyaman Bu Dewi", lalu login `dewi@example.com` dan menu produk aktif.
 5. **Status pesanan:** penjual mengubah status menjadi diproses/dikirim/selesai, dan pembeli melihat perubahannya.
 
-## Kriteria Penilaian
-
-| Aspek | Indikator | Skor Maks |
-|---|---|---|
-| Rancangan Basis Data | Struktur tabel dan relasi sesuai kebutuhan multi toko | 20 |
-| Autentikasi & Otorisasi | Login/register berjalan, middleware role berfungsi benar | 20 |
-| CRUD Produk per Toko | Penjual hanya bisa kelola produk miliknya sendiri | 20 |
-| Alur Checkout Multi Toko | Order terpecah otomatis per toko, validasi login sebelum checkout | 20 |
-| Dashboard Admin & Status Pesanan | Approve toko, pantau transaksi, update status pesanan berfungsi | 15 |
-| Laporan & Presentasi | Laporan jelas dan aplikasi dapat didemonstrasikan | 5 |
-| **Total** | | **100** |
 
 ## Screenshot
 
